@@ -64,3 +64,15 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+
+### Run Your Shortcuts
+Run format, build, and test in one go:
+
+```shell
+make check
+Run checks and push with a commit message:
+```
+
+```shell
+make push m="add basic erc721 contract"
+```
