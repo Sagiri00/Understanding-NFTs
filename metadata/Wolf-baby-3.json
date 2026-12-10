@@ -1,0 +1,15 @@
+{
+  "name": "Wolf Baby #3",
+  "description": "A Wolf Baby NFT asking for food from Family Time, built and deployed with Foundry.",
+  "image": "ipfs://bafkreibmt65ez6k4yp7tdehqjzgbw6uvegmizbpayoa5r6vpkcucvojhoi",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Family Time"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Wolf Baby"
+    }
+  ]
+}

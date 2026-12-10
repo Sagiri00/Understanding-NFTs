@@ -1,0 +1,15 @@
+{
+  "name": "Wolf Baby #5",
+  "description": "A 3D Wolf Baby NFT from Family Time, built and deployed with Foundry.",
+  "image": "ipfs://bafkreihitfpvgwb4k6wx6v62zj3anh443ekbu3izfwbrge2zicx52g5sty",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Family Time"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Wolf Baby"
+    }
+  ]
+}

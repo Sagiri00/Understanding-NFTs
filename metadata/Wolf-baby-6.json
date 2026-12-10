@@ -1,0 +1,15 @@
+{
+  "name": "Wolf Baby #6",
+  "description": "A Wolf Baby with BLACK GLASSES NFT from Family Time, built and deployed with Foundry.",
+  "image": "ipfs://bafkreicbq3yqwpdrjfhm6vl67dmtvnyrgipd5is2jc6b3rnwer4rtd7ioq",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Family Time"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Wolf Baby"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Wolf Baby #1",
+  "description": "Scratching the baby wolf from family time, built and deployed with Foundry.",
+  "image": "ipfs://bafybeibuje5jcerbjzh7g5e4cmxnyc3bnesxemz7bcu4u4vlwpwe3bwuxi",
+  "attributes": [
+    {
+      "trait_type": "Series",
+      "value": "Family Time"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Wolf Baby"
+    }
+  ]
+}
