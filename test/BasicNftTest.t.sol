@@ -10,7 +10,7 @@ contract BasicNftTest is Test {
     DeployBasicNft public deployer;
     BasicNft public basicNft;
     address public USER = makeAddr("user");
-    // string memory public constant PUG = ""
+    string public constant Wolf = "ipfs://bafybeibuje5jcerbjzh7g5e4cmxnyc3bnesxemz7bcu4u4vlwpwe3bwuxi";
 
     function setUp() public {
         deployer = new DeployBasicNft();
@@ -21,5 +21,13 @@ contract BasicNftTest is Test {
         string memory expectedName = "Wolf";
         string memory actualName = basicNft.name();
         assert(keccak256(abi.encodePacked(expectedName)) == keccak256(abi.encodePacked(actualName)));
+    }
+
+    function testMint() public {
+        vm.prank(USER);
+        basicNft.mintNFT(Wolf);
+
+        assert(basicNft.balanceOf(USER) == 1);
+        assert(keccak256(abi.encodePacked(Wolf)) == keccak256(abi.encodePacked(basicNft.tokenURI(0))));
     }
 }
