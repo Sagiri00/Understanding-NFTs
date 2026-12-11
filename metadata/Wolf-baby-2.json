@@ -1,7 +1,8 @@
 {
   "name": "Wolf Baby #2",
   "description": "A Wolf Baby ABSOLUTE UPPIES from Family Time, built and deployed with Foundry.",
-  "image": "ipfs://bafkreigzctuq2a2xd4gtihk4kbfq7j3p4bcbqwirt4tie7giohxv4nv4k4",
+  "image": "https://ipfs.io/ipfs/bafkreigzctuq2a2xd4gtihk4kbfq7j3p4bcbqwirt4tie7giohxv4nv4k4",
+  
   "attributes": [
     {
       "trait_type": "Series",

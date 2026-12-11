@@ -1,7 +1,7 @@
 {
   "name": "Wolf Baby #4",
   "description": "A Wolf Baby NFT saying PAPA from Family Time, built and deployed with Foundry.",
-  "image": "ipfs://bafkreidgrwcywmcpsmyibdokofsker3ahziwmlxoykrnbei6s2pwwclxkm",
+  "image": "https://ipfs.io/ipfs/bafkreidgrwcywmcpsmyibdokofsker3ahziwmlxoykrnbei6s2pwwclxkm",
   "attributes": [
     {
       "trait_type": "Series",

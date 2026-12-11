@@ -8,7 +8,7 @@ import {BasicNft} from "src/BasicNft.sol";
 
 contract MintBasicNft is Script {
     string public constant Wolf =
-        "https://gateway.pinata.cloud/ipfs/bafybeiavvb42bv6k46bjyjgnuo2hxhpky3i5lo5m44vsmmsz5eqotidsem/Wolf-baby-3.json";
+        "https://gateway.pinata.cloud/ipfs/bafybeicpcnvbtzm2ljn5n2wapecv6or7oi2xpnomcj6evw7fzkj5vobawy/Wolf-baby-3.json";
 
     function run() external {
         address getMostRecentDeploy = DevOpsTools.get_most_recent_deployment("BasicNft", block.chainid);
