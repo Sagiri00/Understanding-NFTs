@@ -6,6 +6,8 @@ import {ERC721} from "@openzepplin/contracts/token/ERC721/ERC721.sol";
 import {Base64} from "@openzepplin/contracts/utils/Base64.sol";
 
 contract MoodNft is ERC721 {
+    error MoodNft__CantFlipMoodIfNotOwner();
+
     uint256 private s_tokenCounter;
     string private s_sadSVGImageUri;
     string private s_happySVGImageUri;
@@ -58,5 +60,16 @@ contract MoodNft is ERC721 {
                     )
                 )
             ));
+    }
+
+    function DynamicMood(uint256 tokenId) public {
+        if (!_isApprovedOrOwner(msg.sender, tokenId)) {
+            revert MoodNft__CantFlipMoodIfNotOwner();
+        }
+        if (s_tokenIdToMood[tokenId] == Mood.HAPPY) {
+            s_tokenIdToMood[tokenId] = Mood.SAD;
+        } else {
+            s_tokenIdToMood[tokenId] = Mood.HAPPY;
+        }
     }
 }
