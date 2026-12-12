@@ -52,7 +52,7 @@ contract MoodNft is ERC721 {
                             abi.encodePacked(
                                 '{"name":"',
                                 name(),
-                                '", "description": "An NFT that reflects Owner Mood.", "attributes": [{"trait_type": "moodiness", "value": 100}], "image":"data:image/svg+xml;base64,',
+                                '", "description": "An NFT that reflects Owner Mood.", "attributes": [{"trait_type": "moodiness", "value": 100}], "image":"',
                                 imageURI,
                                 '"}'
                             )
