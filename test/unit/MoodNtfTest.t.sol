@@ -8,7 +8,6 @@ import {Base64} from "@openzepplin/contracts/utils/Base64.sol";
 
 contract MoodNftTest is Test {
     MoodNft public moodNft;
-
     string public SAD_SVG_URI;
     string public HAPPY_SVG_URI;
 
